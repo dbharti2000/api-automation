@@ -1,0 +1,7 @@
+{
+  "name": "ITEM_NAME",
+  "data": {
+    "cpu": "CPU_MODEL",
+    "price": "PRICE"
+  }
+}
